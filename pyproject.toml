@@ -1,0 +1,14 @@
+[project]
+name = "policy-conflict-registry"
+version = "0.1.0"
+description = "GenLayer Intelligent Contract for Decentralized Governance Policy Conflict Detection"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pytest>=8.0.0",
+    "genvm-linter>=0.11.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

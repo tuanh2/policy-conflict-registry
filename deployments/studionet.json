@@ -1,0 +1,13 @@
+{
+  "network": "studionet",
+  "chainId": "genlayer-studionet",
+  "contractName": "PolicyConflictRegistry",
+  "contractPath": "contracts/PolicyConflictRegistry.py",
+  "contractAddress": "0xb764d1632269a6B1aC38115bf4D72723D83Af215",
+  "deployerAddress": "0x6A6916cFe543A8eCA9fC62981C407d4eB997D775",
+  "deploymentTransactionHash": "0x5fefbdf8b0c8e9ea89afee5e0e3152a8b091947ebfc1660291e3a0b4e7ae21d6",
+  "runnerVersion": "v0.2.16",
+  "runnerHash": "1jb45aa8ynh2a9c9xn3b7qqh8sm5q93hwfp7jqmwsfhh8jpz09h6",
+  "status": "DEPLOYED_AND_VERIFIED",
+  "lastVerifiedAt": "2026-11-08T18:48:00+07:00"
+}
